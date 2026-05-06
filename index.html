@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web</title>
+
+    <style>
+        html {
+            font-size: 10px;
+        }
+        h1 {
+            font-size: 3rem;
+        }
+        h2 {
+            font-size: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Лаб. №2  Web, Тоцкий Данил ПИ21/2</h1>
+
+    <h2>
+        С помощью telnet localhost 80 подключаемся к localhost с помощью telnet соединения
+    </h2>
+    <img src="telnet_screens/1.png">
+
+    <h2>
+        Войдя в telnet, вводим команду GET /index.php HTTP/1.0
+    </h2>
+    <img src="telnet_screens/2.png">
+
+    <h2>
+        скопируем и вставим команду с набором заголовков для получения содержимого  index.php <br>
+        GET /files/index.php HTTP/1.1 <br>
+        Host: u82770@kubsu-dev.ru
+    </h2>
+    <img src="telnet_screens/3.png">
+
+    <h2>
+        HEAD /files/file.tar.gz HTTP/1.1 <br>
+        Host: u82770@kubsu-dev.ru <br>
+        Connection: close
+    </h2>
+    <img src="telnet_screens/4.png">
+
+    <h2>
+        GET /files/image.png HTTP/1.1 <br>
+        Host: u82770@kubsu-dev.ru <br>
+        Connection: close
+    </h2>
+    <img src="telnet_screens/5.png">
+
+    <h2>
+        POST /files/index.php HTTP/1.1 <br>
+        Host: u82770@kubsu-dev.ru <br>
+        Content-Type: application/x-www-form-urlencoded <br>
+        Content-Length: 13 <br>
+        Connection: close <br> <br>
+        comment=helloworld
+    </h2>
+    <img src="telnet_screens/6.png">
+
+    <h2>
+        GET /files/file.tar.gz HTTP/1.1 <br>
+        Host: u82770@kubsu-dev.ru <br>
+        Range: bytes=0-99 <br>
+        Connection: close
+    </h2>
+    <img src="telnet_screens/7.png">
+
+    <h2>
+        Инициализируем удаленный репозиторий и отправляем сверстанный сайт
+    </h2>
+    <img src="telnet_screens/8.png">
+
+    <h2>
+        Клонируем данные из созданного репозитория на удаленный сервер
+    </h2>
+    <img src="telnet_screens/9.png">
+
+    <h2>
+        Добавим скрины с новыми изменениями
+    </h2>
+    <img src="telnet_screens/10.png">
+
+    <h2>
+        Обновим данные
+    </h2>
+    <img src="telnet_screens/11.png">
+
+
+</body>
+
+</html>
